@@ -1,0 +1,12 @@
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\bin\Debug\NeyWordCup.exe.config
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\bin\Debug\NeyWordCup.exe
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\bin\Debug\NeyWordCup.pdb
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.csproj.AssemblyReference.cache
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.Form1.resources
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.Properties.Resources.resources
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.csproj.GenerateResource.cache
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.csproj.CoreCompileInputs.cache
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.exe
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.pdb
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.exe.config
+C:\Users\Família Pelissari S\source\repos\NeyWordCup\NeyWordCup\obj\Debug\NeyWordCup.frmCadFigurinha.resources
